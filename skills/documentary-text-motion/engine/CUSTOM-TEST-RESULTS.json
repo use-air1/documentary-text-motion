@@ -1,0 +1,488 @@
+[
+  {
+    "id": "fade-up",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "fade-up",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "line-rise",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "line-rise",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "word-cumulative",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "word-cumulative",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "grapheme-cumulative",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "grapheme-cumulative",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "word-mask",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "word-mask",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "char-track",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "char-track",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "tracking-open",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "tracking-open",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "lower-third",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "lower-third",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "lower-third-clean",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "lower-third-clean",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "quote-rule",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "quote-rule",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "before-after",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "before-after",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "scorecard",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "scorecard",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "timeline-span",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "timeline-span",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "metric-unit",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "metric-unit",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "percentage-bar",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "percentage-bar",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "annotation-leader",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "annotation-leader",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "date-roll",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "date-roll",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "number-crossfade",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "number-crossfade",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "footnote-link",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "footnote-link",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "definition-card",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "definition-card",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "caption-focus",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "caption-focus",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "source-banner",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "source-banner",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "fade-in",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "fade-in",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 50,
+    "status": "PASS"
+  },
+  {
+    "id": "line-rise",
+    "alpha": "RGBA PNG MOV exact frame bytes",
+    "frames": 36,
+    "status": "PASS"
+  },
+  {
+    "id": "grapheme-cumulative",
+    "alpha": "RGBA PNG MOV exact frame bytes",
+    "frames": 36,
+    "status": "PASS"
+  },
+  {
+    "id": "lower-third",
+    "alpha": "RGBA PNG MOV exact frame bytes",
+    "frames": 36,
+    "status": "PASS"
+  },
+  {
+    "id": "quote-rule",
+    "alpha": "RGBA PNG MOV exact frame bytes",
+    "frames": 36,
+    "status": "PASS"
+  },
+  {
+    "id": "metric-unit",
+    "alpha": "RGBA PNG MOV exact frame bytes",
+    "frames": 36,
+    "status": "PASS"
+  },
+  {
+    "id": "percentage-bar",
+    "alpha": "RGBA PNG MOV exact frame bytes",
+    "frames": 36,
+    "status": "PASS"
+  },
+  {
+    "id": "annotation-leader",
+    "alpha": "RGBA PNG MOV exact frame bytes",
+    "frames": 36,
+    "status": "PASS"
+  },
+  {
+    "id": "fade-in",
+    "guard": "rejected invalid input",
+    "status": "PASS"
+  },
+  {
+    "id": "char-rise",
+    "guard": "rejected invalid input",
+    "status": "PASS"
+  },
+  {
+    "id": "lower-third",
+    "guard": "rejected invalid input",
+    "status": "PASS"
+  },
+  {
+    "id": "date-roll",
+    "guard": "rejected invalid input",
+    "status": "PASS"
+  },
+  {
+    "id": "percentage-bar",
+    "guard": "rejected invalid input",
+    "status": "PASS"
+  },
+  {
+    "id": "fade-in",
+    "guard": "rejected invalid input",
+    "status": "PASS"
+  }
+]

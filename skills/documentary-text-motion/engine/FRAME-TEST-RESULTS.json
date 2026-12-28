@@ -1,0 +1,3964 @@
+[
+  {
+    "id": "fade-in",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      188,
+      169,
+      450,
+      194
+    ],
+    "last": [
+      188,
+      169,
+      450,
+      194
+    ],
+    "max_center_step": 0.00139,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "fade-in",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      107,
+      314,
+      251,
+      328
+    ],
+    "last": [
+      107,
+      314,
+      251,
+      328
+    ],
+    "max_center_step": 0.00078,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "fade-up",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      155,
+      166,
+      486,
+      199
+    ],
+    "last": [
+      155,
+      166,
+      486,
+      199
+    ],
+    "max_center_step": 0.00278,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "fade-up",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      89,
+      311,
+      271,
+      330
+    ],
+    "last": [
+      89,
+      311,
+      271,
+      330
+    ],
+    "max_center_step": 0.00156,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "fade-down",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      178,
+      166,
+      461,
+      199
+    ],
+    "last": [
+      178,
+      166,
+      461,
+      199
+    ],
+    "max_center_step": 0.00278,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "fade-down",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      102,
+      311,
+      258,
+      330
+    ],
+    "last": [
+      102,
+      311,
+      258,
+      330
+    ],
+    "max_center_step": 0.00156,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "lateral-settle",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      162,
+      166,
+      477,
+      199
+    ],
+    "last": [
+      162,
+      166,
+      477,
+      199
+    ],
+    "max_center_step": 0.00313,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "lateral-settle",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      93,
+      311,
+      266,
+      330
+    ],
+    "last": [
+      93,
+      311,
+      266,
+      330
+    ],
+    "max_center_step": 0.00278,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "scale-settle",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      190,
+      166,
+      452,
+      199
+    ],
+    "last": [
+      190,
+      166,
+      452,
+      199
+    ],
+    "max_center_step": 0.00278,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "scale-settle",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      108,
+      311,
+      252,
+      330
+    ],
+    "last": [
+      108,
+      311,
+      252,
+      330
+    ],
+    "max_center_step": 0.00417,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "blur-resolve",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      130,
+      166,
+      511,
+      194
+    ],
+    "last": [
+      130,
+      166,
+      511,
+      194
+    ],
+    "max_center_step": 0.00313,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "blur-resolve",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      75,
+      311,
+      283,
+      328
+    ],
+    "last": [
+      75,
+      311,
+      283,
+      328
+    ],
+    "max_center_step": 0.00278,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "tracking-close",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      191,
+      169,
+      450,
+      194
+    ],
+    "last": [
+      191,
+      169,
+      450,
+      194
+    ],
+    "max_center_step": 0.00234,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "tracking-close",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      109,
+      314,
+      251,
+      328
+    ],
+    "last": [
+      109,
+      314,
+      251,
+      328
+    ],
+    "max_center_step": 0.00278,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "tracking-open",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      172,
+      169,
+      468,
+      194
+    ],
+    "last": [
+      172,
+      169,
+      468,
+      194
+    ],
+    "max_center_step": 0.00234,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "tracking-open",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      99,
+      314,
+      261,
+      328
+    ],
+    "last": [
+      99,
+      314,
+      261,
+      328
+    ],
+    "max_center_step": 0.00278,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "baseline-mask",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      215,
+      166,
+      425,
+      199
+    ],
+    "last": [
+      215,
+      166,
+      425,
+      199
+    ],
+    "max_center_step": 0.00972,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "baseline-mask",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      123,
+      311,
+      238,
+      330
+    ],
+    "last": [
+      123,
+      311,
+      238,
+      330
+    ],
+    "max_center_step": 0.00469,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "ascent-mask",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      178,
+      166,
+      461,
+      194
+    ],
+    "last": [
+      178,
+      166,
+      461,
+      194
+    ],
+    "max_center_step": 0.00972,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "ascent-mask",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      102,
+      311,
+      258,
+      328
+    ],
+    "last": [
+      102,
+      311,
+      258,
+      328
+    ],
+    "max_center_step": 0.00313,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "left-mask",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      213,
+      167,
+      427,
+      194
+    ],
+    "last": [
+      213,
+      167,
+      427,
+      194
+    ],
+    "max_center_step": 0.01875,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "left-mask",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      121,
+      312,
+      238,
+      328
+    ],
+    "last": [
+      121,
+      312,
+      238,
+      328
+    ],
+    "max_center_step": 0.01806,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "center-mask",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      204,
+      166,
+      437,
+      194
+    ],
+    "last": [
+      204,
+      166,
+      437,
+      194
+    ],
+    "max_center_step": 0.00391,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "center-mask",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      116,
+      311,
+      244,
+      328
+    ],
+    "last": [
+      116,
+      311,
+      244,
+      328
+    ],
+    "max_center_step": 0.00556,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "word-fade",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      114,
+      166,
+      526,
+      199
+    ],
+    "last": [
+      114,
+      166,
+      526,
+      199
+    ],
+    "max_center_step": 0.11875,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "word-fade",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      67,
+      311,
+      293,
+      330
+    ],
+    "last": [
+      67,
+      311,
+      293,
+      330
+    ],
+    "max_center_step": 0.11667,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "word-rise",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      102,
+      167,
+      536,
+      199
+    ],
+    "last": [
+      102,
+      167,
+      536,
+      199
+    ],
+    "max_center_step": 0.10312,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "word-rise",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      57,
+      311,
+      303,
+      330
+    ],
+    "last": [
+      57,
+      311,
+      303,
+      330
+    ],
+    "max_center_step": 0.10278,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "word-mask",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      114,
+      166,
+      525,
+      199
+    ],
+    "last": [
+      114,
+      166,
+      525,
+      199
+    ],
+    "max_center_step": 0.08906,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "word-mask",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      67,
+      311,
+      292,
+      330
+    ],
+    "last": [
+      67,
+      311,
+      292,
+      330
+    ],
+    "max_center_step": 0.09167,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "char-fade",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      220,
+      169,
+      422,
+      194
+    ],
+    "last": [
+      220,
+      169,
+      422,
+      194
+    ],
+    "max_center_step": 0.03516,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "char-fade",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      125,
+      314,
+      236,
+      328
+    ],
+    "last": [
+      125,
+      314,
+      236,
+      328
+    ],
+    "max_center_step": 0.03472,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "char-rise",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      220,
+      169,
+      421,
+      194
+    ],
+    "last": [
+      220,
+      169,
+      421,
+      194
+    ],
+    "max_center_step": 0.03203,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "char-rise",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      125,
+      314,
+      236,
+      328
+    ],
+    "last": [
+      125,
+      314,
+      236,
+      328
+    ],
+    "max_center_step": 0.03194,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "char-track",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      222,
+      169,
+      416,
+      194
+    ],
+    "last": [
+      222,
+      169,
+      416,
+      194
+    ],
+    "max_center_step": 0.02266,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "char-track",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      127,
+      314,
+      233,
+      328
+    ],
+    "last": [
+      127,
+      314,
+      233,
+      328
+    ],
+    "max_center_step": 0.02361,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "line-fade",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      190,
+      146,
+      447,
+      215
+    ],
+    "last": [
+      190,
+      146,
+      447,
+      215
+    ],
+    "max_center_step": 0.05,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "line-fade",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      109,
+      301,
+      249,
+      339
+    ],
+    "last": [
+      109,
+      301,
+      249,
+      339
+    ],
+    "max_center_step": 0.01484,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "line-rise",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      201,
+      144,
+      437,
+      215
+    ],
+    "last": [
+      201,
+      144,
+      437,
+      215
+    ],
+    "max_center_step": 0.06111,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "line-rise",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      115,
+      299,
+      244,
+      339
+    ],
+    "last": [
+      115,
+      299,
+      244,
+      339
+    ],
+    "max_center_step": 0.01875,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "line-mask",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      178,
+      145,
+      461,
+      221
+    ],
+    "last": [
+      178,
+      145,
+      461,
+      221
+    ],
+    "max_center_step": 0.01389,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "line-mask",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      101,
+      300,
+      256,
+      342
+    ],
+    "last": [
+      101,
+      300,
+      256,
+      342
+    ],
+    "max_center_step": 0.01406,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "keyword-color",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      175,
+      166,
+      466,
+      199
+    ],
+    "middle": [
+      175,
+      166,
+      466,
+      199
+    ],
+    "last": [
+      175,
+      166,
+      466,
+      199
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "keyword-color",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      100,
+      311,
+      258,
+      330
+    ],
+    "middle": [
+      100,
+      311,
+      258,
+      330
+    ],
+    "last": [
+      100,
+      311,
+      258,
+      330
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "keyword-focus",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      168,
+      166,
+      472,
+      199
+    ],
+    "middle": [
+      167,
+      165,
+      473,
+      200
+    ],
+    "last": [
+      167,
+      165,
+      473,
+      200
+    ],
+    "max_center_step": 0.00139,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "keyword-focus",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      97,
+      311,
+      262,
+      330
+    ],
+    "middle": [
+      97,
+      311,
+      263,
+      331
+    ],
+    "last": [
+      97,
+      311,
+      263,
+      331
+    ],
+    "max_center_step": 0.00139,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "keyword-weight",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      161,
+      168,
+      478,
+      199
+    ],
+    "middle": [
+      161,
+      168,
+      478,
+      199
+    ],
+    "last": [
+      161,
+      168,
+      478,
+      199
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "keyword-weight",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      93,
+      314,
+      266,
+      331
+    ],
+    "middle": [
+      93,
+      314,
+      266,
+      331
+    ],
+    "last": [
+      93,
+      314,
+      266,
+      331
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "underline-draw",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      189,
+      166,
+      452,
+      200
+    ],
+    "middle": [
+      189,
+      166,
+      452,
+      200
+    ],
+    "last": [
+      189,
+      166,
+      452,
+      200
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "underline-draw",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      108,
+      311,
+      252,
+      332
+    ],
+    "middle": [
+      108,
+      311,
+      253,
+      332
+    ],
+    "last": [
+      108,
+      311,
+      253,
+      332
+    ],
+    "max_center_step": 0.00139,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "underline-sweep",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      225,
+      166,
+      415,
+      200
+    ],
+    "middle": [
+      224,
+      166,
+      417,
+      200
+    ],
+    "last": [
+      224,
+      166,
+      417,
+      200
+    ],
+    "max_center_step": 0.00078,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "underline-sweep",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      128,
+      311,
+      232,
+      332
+    ],
+    "middle": [
+      127,
+      311,
+      234,
+      332
+    ],
+    "last": [
+      127,
+      311,
+      234,
+      332
+    ],
+    "max_center_step": 0.00139,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "marker-reveal",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      185,
+      166,
+      455,
+      199
+    ],
+    "middle": [
+      185,
+      166,
+      456,
+      199
+    ],
+    "last": [
+      185,
+      166,
+      456,
+      199
+    ],
+    "max_center_step": 0.00078,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "marker-reveal",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      105,
+      311,
+      254,
+      330
+    ],
+    "middle": [
+      105,
+      311,
+      255,
+      330
+    ],
+    "last": [
+      105,
+      311,
+      255,
+      330
+    ],
+    "max_center_step": 0.00139,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "bracket-reveal",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      183,
+      165,
+      458,
+      201
+    ],
+    "middle": [
+      183,
+      165,
+      458,
+      201
+    ],
+    "last": [
+      183,
+      165,
+      458,
+      201
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "bracket-reveal",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      105,
+      311,
+      256,
+      332
+    ],
+    "middle": [
+      105,
+      311,
+      256,
+      332
+    ],
+    "last": [
+      105,
+      311,
+      256,
+      332
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "strike-replace",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      194,
+      166,
+      445,
+      199
+    ],
+    "middle": [
+      194,
+      164,
+      447,
+      234
+    ],
+    "last": [
+      194,
+      158,
+      447,
+      231
+    ],
+    "max_center_step": 0.05139,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "strike-replace",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      111,
+      311,
+      249,
+      330
+    ],
+    "middle": [
+      111,
+      310,
+      250,
+      350
+    ],
+    "last": [
+      111,
+      307,
+      250,
+      348
+    ],
+    "max_center_step": 0.01641,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "type-crossfade",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      192,
+      166,
+      448,
+      199
+    ],
+    "middle": [
+      192,
+      166,
+      448,
+      199
+    ],
+    "last": [
+      172,
+      166,
+      468,
+      194
+    ],
+    "max_center_step": 0.00694,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "type-crossfade",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      109,
+      311,
+      250,
+      330
+    ],
+    "middle": [
+      109,
+      311,
+      250,
+      330
+    ],
+    "last": [
+      99,
+      311,
+      260,
+      328
+    ],
+    "max_center_step": 0.00156,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "type-match",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      229,
+      166,
+      411,
+      199
+    ],
+    "middle": [
+      229,
+      166,
+      411,
+      199
+    ],
+    "last": [
+      229,
+      167,
+      483,
+      199
+    ],
+    "max_center_step": 0.05625,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "type-match",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      130,
+      311,
+      229,
+      330
+    ],
+    "middle": [
+      130,
+      311,
+      229,
+      330
+    ],
+    "last": [
+      130,
+      312,
+      268,
+      330
+    ],
+    "max_center_step": 0.05417,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "type-slide",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      202,
+      166,
+      437,
+      199
+    ],
+    "middle": [
+      181,
+      158,
+      437,
+      203
+    ],
+    "last": [
+      172,
+      166,
+      468,
+      194
+    ],
+    "max_center_step": 0.02187,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "type-slide",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      115,
+      311,
+      244,
+      330
+    ],
+    "middle": [
+      104,
+      308,
+      244,
+      333
+    ],
+    "last": [
+      99,
+      311,
+      260,
+      328
+    ],
+    "max_center_step": 0.02083,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "type-focus-swap",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      188,
+      166,
+      453,
+      199
+    ],
+    "middle": [
+      186,
+      164,
+      454,
+      201
+    ],
+    "last": [
+      172,
+      166,
+      468,
+      194
+    ],
+    "max_center_step": 0.00694,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "type-focus-swap",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      107,
+      311,
+      252,
+      330
+    ],
+    "middle": [
+      106,
+      310,
+      253,
+      331
+    ],
+    "last": [
+      99,
+      311,
+      260,
+      328
+    ],
+    "max_center_step": 0.00156,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "date-roll",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      245,
+      158,
+      393,
+      203
+    ],
+    "middle": [
+      247,
+      158,
+      395,
+      203
+    ],
+    "last": [
+      247,
+      158,
+      395,
+      203
+    ],
+    "max_center_step": 0.03472,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "date-roll",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      138,
+      307,
+      221,
+      332
+    ],
+    "middle": [
+      139,
+      307,
+      222,
+      332
+    ],
+    "last": [
+      139,
+      307,
+      222,
+      332
+    ],
+    "max_center_step": 0.01094,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "number-roll",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      265,
+      158,
+      375,
+      202
+    ],
+    "middle": [
+      267,
+      158,
+      373,
+      203
+    ],
+    "last": [
+      267,
+      158,
+      373,
+      203
+    ],
+    "max_center_step": 0.03472,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "number-roll",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      149,
+      307,
+      211,
+      332
+    ],
+    "middle": [
+      150,
+      307,
+      210,
+      332
+    ],
+    "last": [
+      150,
+      307,
+      210,
+      332
+    ],
+    "max_center_step": 0.01172,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "count-up",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      303,
+      155,
+      336,
+      204
+    ],
+    "middle": [
+      269,
+      155,
+      368,
+      204
+    ],
+    "last": [
+      269,
+      155,
+      368,
+      204
+    ],
+    "max_center_step": 0.00313,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "count-up",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      171,
+      307,
+      190,
+      333
+    ],
+    "middle": [
+      152,
+      307,
+      208,
+      333
+    ],
+    "last": [
+      152,
+      307,
+      208,
+      333
+    ],
+    "max_center_step": 0.00417,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "number-crossfade",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      285,
+      158,
+      354,
+      202
+    ],
+    "middle": [
+      285,
+      158,
+      354,
+      202
+    ],
+    "last": [
+      288,
+      158,
+      354,
+      203
+    ],
+    "max_center_step": 0.00234,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "number-crossfade",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      160,
+      307,
+      200,
+      332
+    ],
+    "middle": [
+      160,
+      307,
+      200,
+      332
+    ],
+    "last": [
+      161,
+      307,
+      199,
+      332
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "fraction-reveal",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      289,
+      184,
+      290,
+      185
+    ],
+    "middle": [
+      289,
+      156,
+      352,
+      211
+    ],
+    "last": [
+      289,
+      156,
+      352,
+      211
+    ],
+    "max_center_step": 0.00972,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "fraction-reveal",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      163,
+      322,
+      164,
+      323
+    ],
+    "middle": [
+      163,
+      307,
+      198,
+      337
+    ],
+    "last": [
+      163,
+      307,
+      198,
+      337
+    ],
+    "max_center_step": 0.00417,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "chapter-kicker",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      208,
+      169,
+      209,
+      170
+    ],
+    "middle": [
+      208,
+      156,
+      431,
+      199
+    ],
+    "last": [
+      208,
+      156,
+      431,
+      199
+    ],
+    "max_center_step": 0.11094,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "chapter-kicker",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      119,
+      314,
+      120,
+      315
+    ],
+    "middle": [
+      119,
+      304,
+      240,
+      330
+    ],
+    "last": [
+      119,
+      304,
+      240,
+      330
+    ],
+    "max_center_step": 0.08194,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "date-place",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      223,
+      169,
+      224,
+      170
+    ],
+    "middle": [
+      222,
+      156,
+      416,
+      199
+    ],
+    "last": [
+      222,
+      156,
+      416,
+      199
+    ],
+    "max_center_step": 0.04444,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "date-place",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      127,
+      314,
+      128,
+      315
+    ],
+    "middle": [
+      126,
+      304,
+      267,
+      330
+    ],
+    "last": [
+      126,
+      304,
+      267,
+      330
+    ],
+    "max_center_step": 0.01328,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "quote-reveal",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      142,
+      169,
+      474,
+      213
+    ],
+    "last": [
+      142,
+      169,
+      474,
+      213
+    ],
+    "max_center_step": 0.02083,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "quote-reveal",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      68,
+      313,
+      292,
+      340
+    ],
+    "last": [
+      68,
+      313,
+      292,
+      340
+    ],
+    "max_center_step": 0.01806,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "quote-line",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      144,
+      135,
+      473,
+      231
+    ],
+    "last": [
+      144,
+      135,
+      473,
+      231
+    ],
+    "max_center_step": 0.04028,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "quote-line",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      68,
+      293,
+      292,
+      350
+    ],
+    "last": [
+      68,
+      293,
+      292,
+      350
+    ],
+    "max_center_step": 0.01667,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "lower-third",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      67,
+      285,
+      68,
+      286
+    ],
+    "middle": [
+      67,
+      264,
+      251,
+      301
+    ],
+    "last": [
+      67,
+      264,
+      251,
+      301
+    ],
+    "max_center_step": 0.03203,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "lower-third",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      38,
+      502,
+      39,
+      503
+    ],
+    "middle": [
+      38,
+      489,
+      179,
+      511
+    ],
+    "last": [
+      38,
+      489,
+      179,
+      511
+    ],
+    "max_center_step": 0.08333,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "lower-third-clean",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      60,
+      258,
+      68,
+      300
+    ],
+    "middle": [
+      60,
+      258,
+      257,
+      301
+    ],
+    "last": [
+      60,
+      258,
+      257,
+      301
+    ],
+    "max_center_step": 0.04531,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "lower-third-clean",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      34,
+      486,
+      39,
+      510
+    ],
+    "middle": [
+      34,
+      486,
+      183,
+      511
+    ],
+    "last": [
+      34,
+      486,
+      183,
+      511
+    ],
+    "max_center_step": 0.09583,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "source-credit",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      64,
+      311,
+      247,
+      320
+    ],
+    "last": [
+      64,
+      311,
+      247,
+      320
+    ],
+    "max_center_step": 0.00078,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "source-credit",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      36,
+      562,
+      178,
+      570
+    ],
+    "last": [
+      36,
+      562,
+      178,
+      570
+    ],
+    "max_center_step": 0.00139,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "caption-line",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      176,
+      287,
+      464,
+      306
+    ],
+    "last": [
+      176,
+      287,
+      464,
+      306
+    ],
+    "max_center_step": 0.00278,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "caption-line",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      103,
+      530,
+      255,
+      540
+    ],
+    "last": [
+      103,
+      530,
+      255,
+      540
+    ],
+    "max_center_step": 0.00156,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "caption-focus",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      208,
+      287,
+      431,
+      302
+    ],
+    "middle": [
+      208,
+      287,
+      431,
+      302
+    ],
+    "last": [
+      208,
+      287,
+      431,
+      302
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "caption-focus",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      121,
+      530,
+      238,
+      538
+    ],
+    "middle": [
+      121,
+      530,
+      238,
+      538
+    ],
+    "last": [
+      121,
+      530,
+      238,
+      538
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "closing-title",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      174,
+      166,
+      466,
+      199
+    ],
+    "last": [
+      174,
+      166,
+      466,
+      199
+    ],
+    "max_center_step": 0.00078,
+    "settled_hold": false,
+    "status": "PASS"
+  },
+  {
+    "id": "closing-title",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      100,
+      311,
+      259,
+      330
+    ],
+    "last": [
+      101,
+      311,
+      259,
+      330
+    ],
+    "max_center_step": 0.00139,
+    "settled_hold": false,
+    "status": "PASS"
+  },
+  {
+    "id": "chapter-index",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      294,
+      169,
+      295,
+      170
+    ],
+    "middle": [
+      205,
+      151,
+      436,
+      197
+    ],
+    "last": [
+      205,
+      151,
+      436,
+      197
+    ],
+    "max_center_step": 0.0375,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "chapter-index",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      166,
+      314,
+      167,
+      315
+    ],
+    "middle": [
+      115,
+      301,
+      244,
+      330
+    ],
+    "last": [
+      115,
+      301,
+      244,
+      330
+    ],
+    "max_center_step": 0.01172,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "timeline-pin",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      179,
+      206,
+      324,
+      213
+    ],
+    "middle": [
+      179,
+      158,
+      462,
+      213
+    ],
+    "last": [
+      179,
+      158,
+      462,
+      213
+    ],
+    "max_center_step": 0.03906,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "timeline-pin",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      101,
+      333,
+      184,
+      340
+    ],
+    "middle": [
+      101,
+      305,
+      260,
+      340
+    ],
+    "last": [
+      101,
+      305,
+      260,
+      340
+    ],
+    "max_center_step": 0.01667,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "timeline-span",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      179,
+      201,
+      180,
+      210
+    ],
+    "middle": [
+      152,
+      172,
+      490,
+      220
+    ],
+    "last": [
+      152,
+      172,
+      490,
+      220
+    ],
+    "max_center_step": 0.21641,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "timeline-span",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      101,
+      332,
+      102,
+      337
+    ],
+    "middle": [
+      86,
+      315,
+      276,
+      342
+    ],
+    "last": [
+      86,
+      315,
+      276,
+      342
+    ],
+    "max_center_step": 0.21528,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "quote-rule",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      195,
+      168,
+      196,
+      169
+    ],
+    "middle": [
+      173,
+      168,
+      465,
+      213
+    ],
+    "last": [
+      173,
+      168,
+      465,
+      213
+    ],
+    "max_center_step": 0.03056,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "quote-rule",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      108,
+      313,
+      109,
+      314
+    ],
+    "middle": [
+      68,
+      313,
+      292,
+      340
+    ],
+    "last": [
+      68,
+      313,
+      292,
+      340
+    ],
+    "max_center_step": 0.01111,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "quote-context",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      173,
+      155,
+      465,
+      213
+    ],
+    "last": [
+      173,
+      155,
+      465,
+      213
+    ],
+    "max_center_step": 0.04444,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "quote-context",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      68,
+      303,
+      292,
+      340
+    ],
+    "last": [
+      68,
+      303,
+      292,
+      340
+    ],
+    "max_center_step": 0.01406,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "citation-tag",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      184,
+      165,
+      457,
+      216
+    ],
+    "middle": [
+      184,
+      165,
+      457,
+      216
+    ],
+    "last": [
+      184,
+      165,
+      457,
+      216
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "citation-tag",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      105,
+      312,
+      256,
+      340
+    ],
+    "middle": [
+      105,
+      312,
+      256,
+      340
+    ],
+    "last": [
+      105,
+      312,
+      256,
+      340
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "footnote-link",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      159,
+      165,
+      499,
+      197
+    ],
+    "last": [
+      159,
+      165,
+      499,
+      197
+    ],
+    "max_center_step": 0.01484,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "footnote-link",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      92,
+      309,
+      282,
+      329
+    ],
+    "last": [
+      92,
+      309,
+      282,
+      329
+    ],
+    "max_center_step": 0.01806,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "source-banner",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      183,
+      276,
+      458,
+      320
+    ],
+    "middle": [
+      183,
+      276,
+      458,
+      320
+    ],
+    "last": [
+      183,
+      276,
+      458,
+      320
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "source-banner",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      105,
+      518,
+      256,
+      543
+    ],
+    "middle": [
+      105,
+      518,
+      256,
+      543
+    ],
+    "last": [
+      105,
+      518,
+      256,
+      543
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "map-location",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      176,
+      105,
+      431,
+      241
+    ],
+    "middle": [
+      176,
+      105,
+      431,
+      241
+    ],
+    "last": [
+      176,
+      105,
+      431,
+      241
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "map-location",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      97,
+      208,
+      244,
+      426
+    ],
+    "middle": [
+      97,
+      205,
+      244,
+      426
+    ],
+    "last": [
+      97,
+      205,
+      244,
+      426
+    ],
+    "max_center_step": 0.00234,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "annotation-leader",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      176,
+      234,
+      183,
+      241
+    ],
+    "middle": [
+      176,
+      113,
+      394,
+      241
+    ],
+    "last": [
+      176,
+      113,
+      394,
+      241
+    ],
+    "max_center_step": 0.00139,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "annotation-leader",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      97,
+      419,
+      104,
+      426
+    ],
+    "middle": [
+      97,
+      213,
+      223,
+      426
+    ],
+    "last": [
+      97,
+      213,
+      223,
+      426
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "metric-unit",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      266,
+      164,
+      376,
+      197
+    ],
+    "last": [
+      266,
+      164,
+      376,
+      197
+    ],
+    "max_center_step": 0.02891,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "metric-unit",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      146,
+      309,
+      215,
+      329
+    ],
+    "last": [
+      146,
+      309,
+      215,
+      329
+    ],
+    "max_center_step": 0.03611,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "metric-context",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      239,
+      164,
+      400,
+      229
+    ],
+    "last": [
+      239,
+      164,
+      400,
+      229
+    ],
+    "max_center_step": 0.04444,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "metric-context",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      119,
+      312,
+      242,
+      348
+    ],
+    "last": [
+      119,
+      312,
+      242,
+      348
+    ],
+    "max_center_step": 0.01406,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "before-after",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      320,
+      165,
+      321,
+      207
+    ],
+    "middle": [
+      186,
+      165,
+      449,
+      213
+    ],
+    "last": [
+      186,
+      165,
+      449,
+      213
+    ],
+    "max_center_step": 0.09922,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "before-after",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      180,
+      312,
+      181,
+      335
+    ],
+    "middle": [
+      100,
+      312,
+      257,
+      338
+    ],
+    "last": [
+      100,
+      312,
+      257,
+      338
+    ],
+    "max_center_step": 0.10417,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "delta-display",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      245,
+      164,
+      393,
+      228
+    ],
+    "last": [
+      245,
+      164,
+      393,
+      228
+    ],
+    "max_center_step": 0.04444,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "delta-display",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      124,
+      312,
+      237,
+      347
+    ],
+    "last": [
+      124,
+      312,
+      237,
+      347
+    ],
+    "max_center_step": 0.01406,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "percentage-bar",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      173,
+      211,
+      468,
+      218
+    ],
+    "middle": [
+      173,
+      164,
+      468,
+      232
+    ],
+    "last": [
+      173,
+      164,
+      468,
+      232
+    ],
+    "max_center_step": 0.06528,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "percentage-bar",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      97,
+      337,
+      264,
+      343
+    ],
+    "middle": [
+      97,
+      312,
+      264,
+      350
+    ],
+    "last": [
+      97,
+      312,
+      264,
+      350
+    ],
+    "max_center_step": 0.01953,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "rank-card",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      301,
+      233,
+      302,
+      234
+    ],
+    "middle": [
+      255,
+      156,
+      383,
+      234
+    ],
+    "last": [
+      255,
+      156,
+      383,
+      234
+    ],
+    "max_center_step": 0.00469,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "rank-card",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      169,
+      350,
+      170,
+      351
+    ],
+    "middle": [
+      131,
+      308,
+      230,
+      351
+    ],
+    "last": [
+      131,
+      308,
+      230,
+      351
+    ],
+    "max_center_step": 0.00694,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "scorecard",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      141,
+      159,
+      500,
+      228
+    ],
+    "middle": [
+      141,
+      159,
+      500,
+      228
+    ],
+    "last": [
+      141,
+      159,
+      500,
+      228
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "scorecard",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      79,
+      308,
+      282,
+      347
+    ],
+    "middle": [
+      79,
+      308,
+      282,
+      347
+    ],
+    "last": [
+      79,
+      308,
+      282,
+      347
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "range-display",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      183,
+      201,
+      457,
+      206
+    ],
+    "middle": [
+      172,
+      170,
+      471,
+      215
+    ],
+    "last": [
+      172,
+      170,
+      471,
+      215
+    ],
+    "max_center_step": 0.0125,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "range-display",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      103,
+      331,
+      257,
+      334
+    ],
+    "middle": [
+      96,
+      314,
+      266,
+      339
+    ],
+    "last": [
+      96,
+      314,
+      266,
+      339
+    ],
+    "max_center_step": 0.01111,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "definition-card",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      297,
+      185,
+      298,
+      186
+    ],
+    "middle": [
+      229,
+      155,
+      411,
+      208
+    ],
+    "last": [
+      229,
+      155,
+      411,
+      208
+    ],
+    "max_center_step": 0.03056,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "definition-card",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      167,
+      323,
+      168,
+      324
+    ],
+    "middle": [
+      110,
+      305,
+      250,
+      336
+    ],
+    "last": [
+      110,
+      305,
+      250,
+      336
+    ],
+    "max_center_step": 0.00937,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "section-rule",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      160,
+      163,
+      161,
+      164
+    ],
+    "middle": [
+      160,
+      163,
+      481,
+      191
+    ],
+    "last": [
+      160,
+      163,
+      481,
+      191
+    ],
+    "max_center_step": 0.01172,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "section-rule",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      90,
+      310,
+      91,
+      311
+    ],
+    "middle": [
+      90,
+      310,
+      271,
+      326
+    ],
+    "last": [
+      90,
+      310,
+      271,
+      326
+    ],
+    "max_center_step": 0.0125,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "key-phrase-inset",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      182,
+      163,
+      459,
+      202
+    ],
+    "middle": [
+      182,
+      163,
+      459,
+      202
+    ],
+    "last": [
+      182,
+      163,
+      459,
+      202
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "key-phrase-inset",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      104,
+      311,
+      257,
+      332
+    ],
+    "middle": [
+      104,
+      311,
+      257,
+      332
+    ],
+    "last": [
+      104,
+      311,
+      257,
+      332
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "word-cumulative",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      105,
+      170,
+      537,
+      197
+    ],
+    "last": [
+      105,
+      170,
+      537,
+      197
+    ],
+    "max_center_step": 0.10703,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "word-cumulative",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      60,
+      314,
+      300,
+      329
+    ],
+    "last": [
+      60,
+      314,
+      300,
+      329
+    ],
+    "max_center_step": 0.10556,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "grapheme-cumulative",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      230,
+      170,
+      410,
+      191
+    ],
+    "last": [
+      230,
+      170,
+      410,
+      191
+    ],
+    "max_center_step": 0.02266,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "grapheme-cumulative",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": null,
+    "middle": [
+      131,
+      314,
+      231,
+      326
+    ],
+    "last": [
+      131,
+      314,
+      231,
+      326
+    ],
+    "max_center_step": 0.02222,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "keyword-rule",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      182,
+      170,
+      456,
+      198
+    ],
+    "middle": [
+      182,
+      170,
+      456,
+      198
+    ],
+    "last": [
+      182,
+      170,
+      456,
+      198
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "keyword-rule",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      103,
+      314,
+      255,
+      330
+    ],
+    "middle": [
+      103,
+      314,
+      255,
+      330
+    ],
+    "last": [
+      103,
+      314,
+      255,
+      330
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "keyword-block",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      169,
+      169,
+      471,
+      191
+    ],
+    "middle": [
+      169,
+      168,
+      471,
+      199
+    ],
+    "last": [
+      169,
+      168,
+      471,
+      199
+    ],
+    "max_center_step": 0.00972,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "keyword-block",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      95,
+      314,
+      263,
+      326
+    ],
+    "middle": [
+      95,
+      314,
+      263,
+      331
+    ],
+    "last": [
+      95,
+      314,
+      263,
+      331
+    ],
+    "max_center_step": 0.00391,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "label-chip",
+    "size": [
+      640,
+      360
+    ],
+    "frames": 67,
+    "first": [
+      211,
+      167,
+      430,
+      198
+    ],
+    "middle": [
+      211,
+      167,
+      430,
+      198
+    ],
+    "last": [
+      211,
+      167,
+      430,
+      198
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  },
+  {
+    "id": "label-chip",
+    "size": [
+      360,
+      640
+    ],
+    "frames": 67,
+    "first": [
+      120,
+      313,
+      241,
+      331
+    ],
+    "middle": [
+      120,
+      313,
+      241,
+      331
+    ],
+    "last": [
+      120,
+      313,
+      241,
+      331
+    ],
+    "max_center_step": 0.0,
+    "settled_hold": true,
+    "status": "PASS"
+  }
+]

@@ -1,3 +1,3 @@
-# documentary-text-motion
-
-Repository initialized for the validated source release.
+# Documentary Text Motion 1.1.0
+Independent Claude Code / Codex skill with 74 original restrained text effects, source, catalog, setup and editor's selection notes. No paid renderer. Version 1.1 preserves the 48 original IDs, adds 26 authored evidence/structure/data/annotation styles and improves geometry, glyphs, portrait fitting, frame validation, and atomic export. Unpack at plugin root. For Claude Code isolated session use claude --plugin-dir "path/to/package". On Codex add local plugin marketplace or use supported ZIP upload. Copy engine folder into writable workspace; setup at skills/documentary-text-motion/engine/SETUP.md.
+Visual effects library is separate. This repo contains typography only. Footage, music and narration remain external. Standalone archive GitHub-ready source, not remotely published. Preview files separate.

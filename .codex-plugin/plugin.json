@@ -1,0 +1,27 @@
+{
+  "name": "documentary-text-motion",
+  "version": "1.1.0",
+  "description": "74 restrained documentary text effects, evidence labels, timeline/data typography and deterministic frame-safe overlays.",
+  "author": {
+    "name": "Muhammad Uzair"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Documentary Text Motion",
+    "shortDescription": "74 restrained documentary text effects",
+    "longDescription": "74 restrained documentary text effects, evidence labels, timeline/data typography and deterministic frame-safe overlays.",
+    "developerName": "Muhammad Uzair",
+    "category": "Productivity",
+    "capabilities": [
+      "Render subtle text animation",
+      "Generate alpha overlays",
+      "Select documentary typography",
+      "Evidence annotation",
+      "Data typography",
+      "Explicit safe-area checks"
+    ],
+    "defaultPrompt": [
+      "Create restrained title animations for a documentary."
+    ]
+  }
+}
